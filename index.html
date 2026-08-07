@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ============================================================
+         METADATOS DEL SITIO
+         Qué puedes cambiar:
+         - <title>: el texto que aparece en la pestaña del navegador
+         - <meta name="description">: descripción que muestra Google
+         ============================================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Dental Sonría - Dentista de confianza</title>
+    <meta name="description" content="Clínica dental con más de 15 años de experiencia. Limpieza, ortodoncia, blanqueamiento e implantes. Agenda tu cita hoy.">
+
+    <!-- Tipografías de Google Fonts.
+         Para cambiarlas: ve a fonts.google.com, elige otra fuente,
+         copia el <link> que te da y reemplaza este.
+         También actualiza la variable --fuente-principal en css/styles.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos principal (todos los colores y diseño están ahí) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         1. BARRA DE NAVEGACIÓN (header fijo arriba)
+         Qué puedes cambiar:
+         - El nombre de la clínica en .nav-logo
+         - Los enlaces del menú (deben coincidir con los id de cada sección)
+         - El texto del botón "Agendar cita"
+         ============================================================ -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#inicio" class="nav-logo">Clínica <span>Sonría</span></a>
+
+            <!-- Menú de enlaces. Cada href="#algo" salta a la sección con id="algo" -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#contacto" class="nav-link nav-link--boton">Agendar cita</a></li>
+            </ul>
+
+            <!-- Botón hamburguesa: solo se ve en celulares (ver css) -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">☰</button>
+        </nav>
+    </header>
+
+    <!-- ============================================================
+         2. HERO (la primera pantalla grande que ve el visitante)
+         Es la sección MÁS importante: debe decir qué ofreces,
+         para quién y qué hacer a continuación (botón de acción).
+         Qué puedes cambiar:
+         - El título h1 (mantén las palabras clave de tu negocio)
+         - El subtítulo
+         - El texto y destino de los botones
+         - La imagen de fondo se cambia en css/styles.css (.hero)
+         ============================================================ -->
+    <section class="hero" id="inicio">
+        <div class="container hero-contenido">
+            <h1 class="hero-titulo">Tu sonrisa merece la mejor atención</h1>
+            <p class="hero-subtitulo">
+                Más de 15 años cuidando la salud dental de familias como la tuya.
+                Tecnología moderna, trato humano y precios justos.
+            </p>
+            <div class="hero-botones">
+                <!-- Botón principal (Call To Action / llamada a la acción) -->
+                <a href="#contacto" class="boton boton--primario">Agenda tu cita gratis</a>
+                <!-- Botón secundario, menos llamativo -->
+                <a href="#servicios" class="boton boton--secundario">Ver servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         3. SERVICIOS (tarjetas con lo que ofreces)
+         Qué puedes cambiar:
+         - Agrega o quita tarjetas copiando/borrando un bloque
+           <article class="tarjeta">...</article> completo
+         - El emoji, título, descripción y precio de cada tarjeta
+         ============================================================ -->
+    <section class="seccion" id="servicios">
+        <div class="container">
+            <h2 class="seccion-titulo">Nuestros servicios</h2>
+            <p class="seccion-subtitulo">Todo lo que tu sonrisa necesita en un solo lugar</p>
+
+            <div class="tarjetas-grid">
+                <article class="tarjeta">
+                    <h3>Limpieza dental</h3>
+                    <p>Elimina sarro y manchas. Recomendada cada 6 meses para mantener encías sanas.</p>
+                    <span class="tarjeta-precio">Desde $500</span>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Blanqueamiento</h3>
+                    <p>Aclara tu sonrisa hasta 8 tonos en una sola sesión con tecnología láser.</p>
+                    <span class="tarjeta-precio">Desde $2,500</span>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Ortodoncia</h3>
+                    <p>Brackets tradicionales y alineadores invisibles. Planes de pago mensuales.</p>
+                    <span class="tarjeta-precio">Desde $1,200/mes</span>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Implantes</h3>
+                    <p>Recupera piezas perdidas con implantes de titanio y corona de porcelana.</p>
+                    <span class="tarjeta-precio">Desde $12,000</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         4. NOSOTROS (genera confianza: quiénes son, experiencia)
+         Qué puedes cambiar:
+         - La foto (reemplaza el archivo o la URL en el <img>)
+         - Los textos y los números de las estadísticas
+         ============================================================ -->
+    <section class="seccion seccion--gris" id="nosotros">
+        <div class="container nosotros-grid">
+            <div class="nosotros-imagen">
+                <!-- Imagen de ejemplo desde Unsplash (gratis).
+                     Para usar tu propia foto: guárdala en una carpeta img/
+                     y cambia src="img/mi-foto.jpg" -->
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80"
+                     alt="Consultorio dental moderno" loading="lazy">
+            </div>
+            <div class="nosotros-texto">
+                <h2 class="seccion-titulo seccion-titulo--izquierda">¿Por qué elegirnos?</h2>
+                <p>
+                    Somos un equipo de especialistas certificados comprometidos con tu salud bucal.
+                    Usamos equipo de última generación y esterilización de grado hospitalario.
+                </p>
+                <!-- Estadísticas: números que dan confianza -->
+                <div class="estadisticas">
+                    <div class="estadistica">
+                        <span class="estadistica-numero">15+</span>
+                        <span class="estadistica-texto">Años de experiencia</span>
+                    </div>
+                    <div class="estadistica">
+                        <span class="estadistica-numero">8,000+</span>
+                        <span class="estadistica-texto">Pacientes atendidos</span>
+                    </div>
+                    <div class="estadistica">
+                        <span class="estadistica-numero">4.9★</span>
+                        <span class="estadistica-texto">Calificación en Google</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         5. TESTIMONIOS (opiniones de clientes = prueba social)
+         Qué puedes cambiar:
+         - Copia/borra bloques <blockquote> para más o menos testimonios
+         - Usa opiniones reales de tus reseñas de Google
+         ============================================================ -->
+    <section class="seccion" id="testimonios">
+        <div class="container">
+            <h2 class="seccion-titulo">Lo que dicen nuestros pacientes</h2>
+            <div class="testimonios-grid">
+                <blockquote class="testimonio">
+                    <p>"Tenía pánico al dentista y aquí me trataron con muchísima paciencia. El blanqueamiento quedó increíble."</p>
+                    <footer>— María González</footer>
+                </blockquote>
+                <blockquote class="testimonio">
+                    <p>"Llevé a mis dos hijos a ortodoncia. Los planes de pago hicieron todo mucho más fácil."</p>
+                    <footer>— Carlos Ramírez</footer>
+                </blockquote>
+                <blockquote class="testimonio">
+                    <p>"Puntualidad, limpieza impecable y precios claros desde el inicio. 100% recomendado."</p>
+                    <footer>— Ana Torres</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         6. CONTACTO (formulario + datos del negocio)
+         Qué puedes cambiar:
+         - Teléfono, WhatsApp, dirección y horarios
+         - IMPORTANTE: el formulario ahora solo muestra un mensaje
+           (ver js/main.js). Para recibir correos reales necesitas un
+           servicio como Formspree.io o un backend en PHP.
+         ============================================================ -->
+    <section class="seccion seccion--gris" id="contacto">
+        <div class="container contacto-grid">
+            <div class="contacto-info">
+                <h2 class="seccion-titulo seccion-titulo--izquierda">Agenda tu cita</h2>
+                <p>Déjanos tus datos y te contactamos en menos de 1 hora hábil.</p>
+                <ul class="contacto-lista">
+                    <li>📞 <a href="tel:+525512345678">55 1234 5678</a></li>
+                    <li>💬 <a href="https://wa.me/525512345678" target="_blank" rel="noopener">WhatsApp directo</a></li>
+                    <li>📍 Av. Reforma 123, Col. Centro, CDMX</li>
+                    <li>🕐 Lun a Vie 9:00–19:00 · Sáb 9:00–14:00</li>
+                </ul>
+            </div>
+
+            <!-- Formulario de contacto -->
+            <form class="formulario" id="formulario-contacto">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. 55 1234 5678" required>
+
+                <label for="servicio">Servicio de interés</label>
+                <!-- Las opciones del <select> deben coincidir con tus servicios -->
+                <select id="servicio" name="servicio">
+                    <option value="limpieza">Limpieza dental</option>
+                    <option value="blanqueamiento">Blanqueamiento</option>
+                    <option value="ortodoncia">Ortodoncia</option>
+                    <option value="implantes">Implantes</option>
+                    <option value="otro">Otro / No estoy seguro</option>
+                </select>
+
+                <button type="submit" class="boton boton--primario boton--completo">Solicitar cita</button>
+
+                <!-- Mensaje de éxito, oculto al inicio (lo muestra js/main.js) -->
+                <p class="formulario-exito" id="formulario-exito" hidden>
+                    ✅ ¡Gracias! Te contactaremos muy pronto.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         7. PIE DE PÁGINA (footer)
+         Qué puedes cambiar: redes sociales, año, nombre del negocio
+         ============================================================ -->
+    <footer class="footer">
+        <div class="container footer-contenido">
+            <p>© 2026 Clínica Dental Sonría · Todos los derechos reservados</p>
+            <div class="footer-redes">
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="TikTok">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript: menú móvil, formulario y animaciones -->
+    <script src="js/main.js"></script>
+</body>
+</html>
